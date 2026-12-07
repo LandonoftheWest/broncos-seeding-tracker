@@ -1,0 +1,38 @@
+{
+  "_comment": "EXAMPLE DATA only. This is a made-up Week 14 slate for the demo, not the official NFL schedule.",
+  "week": 14,
+  "games": [
+    {
+      "away": "KC",
+      "home": "HOU"
+    },
+    {
+      "away": "NE",
+      "home": "LAC"
+    },
+    {
+      "away": "CIN",
+      "home": "PIT"
+    },
+    {
+      "away": "BUF",
+      "home": "MIA"
+    },
+    {
+      "away": "IND",
+      "home": "JAX"
+    },
+    {
+      "away": "LV",
+      "home": "TEN"
+    },
+    {
+      "away": "BAL",
+      "home": "SEA"
+    },
+    {
+      "away": "DEN",
+      "home": "CLE"
+    }
+  ]
+}
